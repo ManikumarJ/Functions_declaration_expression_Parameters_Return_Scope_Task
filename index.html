@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Function</title>
+</head>
+<body>
+    <script>
+        // Write a function to add two numbers. 
+        function add(){
+            let a = 20;
+            let b = 10;
+            console.log("Addition : ",a+b);
+        }
+        add();
+
+        // Write a function expression to multiply two numbers. 
+        const multiply = function(){
+            let num1 = 10;
+            let num2 = 5;
+            console.log("Multiply : ", num1 * num2);
+        }
+        multiply();
+
+        // Write an arrow function to subtract two numbers. 
+        const subtract = (a, b) => (a-b);
+        console.log("Subtraction : ", subtract(50, 30));
+
+        // Write a function with parameters and return a value. 
+        function greeting (name){
+            return "Hello, "+ name;
+        }
+        let gree = greeting("Manikumar");
+        console.log(gree);
+
+        // Demonstrate global vs local scope. 
+         
+        // Local scope
+        function loc(){
+            let tot_mark = 89;
+            console.log("Total Mark : ", tot_mark);
+        }
+        loc();
+
+        // Global Scope
+        let tot_sub = 6;
+        function glo(){
+            console.log("Total subject : ", tot_sub);
+        }
+        glo();
+
+    </script>
+</body>
+</html>
